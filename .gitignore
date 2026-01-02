@@ -1,0 +1,11 @@
+# R junk
+.RData
+.Rhistory
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Optional: environments
+env/
+
