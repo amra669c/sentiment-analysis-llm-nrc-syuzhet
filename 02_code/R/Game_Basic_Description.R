@@ -1,9 +1,12 @@
 # Clear workspace
 rm(list = ls())
 
-# Set working directory
-setwd("C:/Users/golna.GOLNAZ/Desktop/Hohenheim/Data Science/Assignment")
+# -----------------------------
+# Setup
+# -----------------------------
+# Set working directory where data and scripts are stored
 
+## setwd()
 
 
 # Load the Datasets

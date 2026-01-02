@@ -1,11 +1,16 @@
 rm(list=ls())
 
 
-# install.packages("syuzhet")
+# Requires the 'syuzhet' package
 library(syuzhet)
 
-# Set working directory
-setwd("C:/Users/golna.GOLNAZ/Desktop/Hohenheim/Data Science/Assignment")
+
+# -----------------------------
+# Setup
+# -----------------------------
+# Set working directory where data and scripts are stored
+
+## setwd()
 
 load("01_data/reviews_final_sentiment_manual.RData")
 

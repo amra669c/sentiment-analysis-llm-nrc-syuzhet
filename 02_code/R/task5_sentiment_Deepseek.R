@@ -2,7 +2,7 @@
 rm(list = ls())
 
 # Set working directory
-setwd("C:/Users/golna.GOLNAZ/Desktop/Hohenheim/Data Science/Assignment")
+## setwd()
 
 # Load required libraries
 library(parallel)

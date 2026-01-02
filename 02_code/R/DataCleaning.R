@@ -1,13 +1,15 @@
 # Clear workspace
 rm(list = ls())
 
-# Set working directory
-setwd("C:/Users/golna.GOLNAZ/Desktop/Hohenheim/Data Science/Assignment")
+# -----------------------------
+# Setup
+# -----------------------------
+# Set working directory where data and scripts are stored
 
-# necessary packages
-install.packages("hunspell")
-install.packages("wordcloud2")
-install.packages("tm")
+# setwd()
+
+
+# Required packages: hunspell, wordcloud2, tm, stringr
 
 library(stringr)
 library(hunspell)
@@ -19,7 +21,7 @@ library(tm)
 
 # Load the reviews
 load("01_data/raw/gamereviews.RData")
-View(game.rev)
+
 
 
 # TASK 3: CLEANING
@@ -90,12 +92,8 @@ cat("Cleaned reviews:", nrow(reviews_final), "\n")
 cat("Saved to: 01_data/reviews_final.RData\n")
 
 # Create a vector with all words in the reviews
-all.words <- NULL
+all.words <- unlist(str_split(reviews.final$review, " "))
 
-for (i in 1:nrow(reviews.final)){
-  tmp <- str_split(reviews.final$review[i], " ", simplify = TRUE)
-  all.words <- c(all.words, tmp)
-}
 
 # sort the words in alphabetical order
 all.words <- sort(all.words)
@@ -130,5 +128,16 @@ wordcloud2(data=word.freq.wof, size=1.2, minSize=3, color = "random-light", back
 word.stems <- unlist(hunspell_stem(all.words.wof))
 word.freq.stems <- data.frame(table(word.stems))
 
-wordcloud2(data=word.freq.wof, size=1.2, minSize=3, color = "random-light", backgroundColor = "black")
+wc_stem <- wordcloud2(
+  data = word.freq.stems,
+  size = 1.2,
+  minSize = 3,
+  color = "random-light",
+  backgroundColor = "black"
+)
 
+htmlwidgets::saveWidget(
+  wc_stem,
+  file = "03_report/wordcloud_stemmed.html",
+  selfcontained = TRUE
+)

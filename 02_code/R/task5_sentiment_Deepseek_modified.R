@@ -22,7 +22,9 @@ library(jsonlite)
 # Setup
 # -----------------------------
 # Set working directory where data and scripts are stored
-setwd("C:/Users/golna.GOLNAZ/Desktop/Hohenheim/Data Science/Assignment")
+
+
+## setwd()
 
 # Load pre-cleaned reviews dataset
 load("01_data/reviews_final_sentiment_syuzhet.RData")

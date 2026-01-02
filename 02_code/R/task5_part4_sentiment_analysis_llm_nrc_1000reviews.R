@@ -1,6 +1,17 @@
 graphics.off()
 rm(list = ls())
 
+
+
+# -----------------------------
+# Setup
+# -----------------------------
+# Set working directory where data and scripts are stored
+
+
+## setwd()
+
+
 # =================================================
 # Helper: extract LLM sentiment (defined ONCE)
 # =================================================
@@ -17,9 +28,9 @@ get_llm_sentiment <- function(sent.deepseek) {
 # =================================================
 # Output path 
 # =================================================
-output_path <- "C:/Users/golna.GOLNAZ/Desktop/Hohenheim/Data Science/Assignment/03_report/graphs"
+output_path <- "03_report/graphs"
 dir.create(output_path, showWarnings = FALSE, recursive = TRUE)
-setwd("C:/Users/golna.GOLNAZ/Desktop/Hohenheim/Data Science/Assignment")
+
 
 # =================================================
 # Load ALL data ONCE
