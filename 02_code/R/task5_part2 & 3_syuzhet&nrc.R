@@ -76,7 +76,10 @@ summary(reviews_final$sentiment_nrc)
 # Overall, the game is perceived positively, but the scores vary because
 # NRC counts emotion words and depends on review length.
 
-
+#-------------------------------------------
+# Add a column containing the normalized nrc
+#-------------------------------------------
+reviews_final$sentiment_nrc_tanh <- tanh(reviews_final$sentiment_nrc)
 
 # save the file
 save(reviews_final,

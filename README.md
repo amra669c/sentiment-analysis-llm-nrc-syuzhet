@@ -49,10 +49,12 @@ The `02_code/` directory contains the following R scripts:
   Applies Syuzhet and NRC lexicon-based sentiment and emotion analysis.
 
 - `251201_sentiment_deepseek.R`  
-  Sentiment analysis using the DeepSeek LLM approach.
-
+  Sentiment analysis using the DeepSeek LLM approach. 
+  
 - `task5_sentiment_Deepseek.R`  
-  Initial DeepSeek-based sentiment analysis implementation.
+  Initial DeepSeek-based sentiment analysis implementation. However the code was not work in local computer therefore we modify that
+  in `task5_sentiment_Deepseek_modified.R` for limited amount of reviews!
+
 
 - `task5_part4_sentiment_analysis_llm_nrc.R`  
   Compares LLM-based emotion analysis with NRC results.
