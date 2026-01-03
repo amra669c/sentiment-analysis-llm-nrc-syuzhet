@@ -47,7 +47,7 @@ summary(tanh(reviews_final$sentiment_syuzhet))
 # interestingly both methods indicate a clearly positive overall sentiment,
 # but the syuzhet-based approach produces more moderate scores compared to the manual implementation.
 
-
+reviews_final$sentiment_syuzhet_bing_tanh <- tanh(reviews_final$sentiment_syuzhet)
 
 #-------------------------------------
 ##sentiment_syuzhet- method "nrc"
